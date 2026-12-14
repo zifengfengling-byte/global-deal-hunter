@@ -1,0 +1,11 @@
+{
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [
+    "global-deal-hunter-daily-recheck",
+    "global-deal-hunter-daily-sweep"
+  ],
+  "name": "GLOBAL DEAL HUNTER｜全球羊毛情报中心",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "global-deal-hunter-quan-qiu-yang-mao-qing-bao-zhong-xin"
+}

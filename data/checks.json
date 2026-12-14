@@ -1,0 +1,3881 @@
+[
+ {
+  "id": 1,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794465303169
+ },
+ {
+  "id": 2,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794465303210
+ },
+ {
+  "id": 3,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794465303232
+ },
+ {
+  "id": 4,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794465303255
+ },
+ {
+  "id": 5,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794465303278
+ },
+ {
+  "id": 6,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794465303304
+ },
+ {
+  "id": 7,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794465303334
+ },
+ {
+  "id": 8,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794465547127
+ },
+ {
+  "id": 9,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794465547180
+ },
+ {
+  "id": 10,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794465547213
+ },
+ {
+  "id": 11,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794465547236
+ },
+ {
+  "id": 12,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794465547263
+ },
+ {
+  "id": 13,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794465547292
+ },
+ {
+  "id": 14,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794465547317
+ },
+ {
+  "id": 15,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794466051004
+ },
+ {
+  "id": 16,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794466051045
+ },
+ {
+  "id": 17,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794466051067
+ },
+ {
+  "id": 18,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794466051087
+ },
+ {
+  "id": 19,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794466051110
+ },
+ {
+  "id": 20,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794466051131
+ },
+ {
+  "id": 21,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794466051149
+ },
+ {
+  "id": 22,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794466067785
+ },
+ {
+  "id": 23,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794466067818
+ },
+ {
+  "id": 24,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794466067841
+ },
+ {
+  "id": 25,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794466067862
+ },
+ {
+  "id": 26,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794466067882
+ },
+ {
+  "id": 27,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794466067901
+ },
+ {
+  "id": 28,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794466067922
+ },
+ {
+  "id": 29,
+  "deal_slug": null,
+  "source_name": "逐条核实 · AIHot 补录卡",
+  "source_url": "https://aihot.news/free-tokens",
+  "status": "可达",
+  "note": "2026-11-12 逐条核实：打开厂商官方页核对 AIHot 补录卡，本次更新 55 条（核实通过者标已核实并纠正到期/条件/厂商口径；查过官方页但对不上者保持未核实，摘要与风险提示同步写入核查结论）。",
+  "checked_at": 1794469076679
+ },
+ {
+  "id": 30,
+  "deal_slug": null,
+  "source_name": "逐条核实 · AIHot 补录卡",
+  "source_url": "https://aihot.news/free-tokens",
+  "status": "可达",
+  "note": "2026-11-12 逐条核实：打开厂商官方页核对 AIHot 补录卡，本次更新 3 条（核实通过者标已核实并纠正到期/条件/厂商口径；官方只证实一部分者标部分核实——硅基流动 ¥16、StepAudio 3、MiniMax Code 每日积分；查过官方页但对不上者保持未核实，摘要与风险提示同步写入核查结论）。",
+  "checked_at": 1794469436617
+ },
+ {
+  "id": 31,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794534549723
+ },
+ {
+  "id": 32,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794534549793
+ },
+ {
+  "id": 33,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794534549817
+ },
+ {
+  "id": 34,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794534549844
+ },
+ {
+  "id": 35,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794534549872
+ },
+ {
+  "id": 36,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794534549896
+ },
+ {
+  "id": 37,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794534549922
+ },
+ {
+  "id": 38,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794560551587
+ },
+ {
+  "id": 39,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794560551612
+ },
+ {
+  "id": 40,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794560551637
+ },
+ {
+  "id": 41,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794560551665
+ },
+ {
+  "id": 42,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794560551687
+ },
+ {
+  "id": 43,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794560551713
+ },
+ {
+  "id": 44,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794560551741
+ },
+ {
+  "id": 45,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794620943936
+ },
+ {
+  "id": 46,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794620944012
+ },
+ {
+  "id": 47,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794620944033
+ },
+ {
+  "id": 48,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794620944056
+ },
+ {
+  "id": 49,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794620944079
+ },
+ {
+  "id": 50,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794620944101
+ },
+ {
+  "id": 51,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794620944122
+ },
+ {
+  "id": 52,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794707342380
+ },
+ {
+  "id": 53,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794707342413
+ },
+ {
+  "id": 54,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794707342437
+ },
+ {
+  "id": 55,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794707342460
+ },
+ {
+  "id": 56,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794707342481
+ },
+ {
+  "id": 57,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794707342503
+ },
+ {
+  "id": 58,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794707342524
+ },
+ {
+  "id": 59,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794793751437
+ },
+ {
+  "id": 60,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794793751468
+ },
+ {
+  "id": 61,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794793751490
+ },
+ {
+  "id": 62,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794793751510
+ },
+ {
+  "id": 63,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794793751531
+ },
+ {
+  "id": 64,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794793751554
+ },
+ {
+  "id": 65,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794793751580
+ },
+ {
+  "id": 66,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794880149777
+ },
+ {
+  "id": 67,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794880149812
+ },
+ {
+  "id": 68,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794880149839
+ },
+ {
+  "id": 69,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794880149862
+ },
+ {
+  "id": 70,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794880149888
+ },
+ {
+  "id": 71,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794880149921
+ },
+ {
+  "id": 72,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794880149949
+ },
+ {
+  "id": 73,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794965348056
+ },
+ {
+  "id": 74,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794965348092
+ },
+ {
+  "id": 75,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794965348115
+ },
+ {
+  "id": 76,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794965348139
+ },
+ {
+  "id": 77,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794965348161
+ },
+ {
+  "id": 78,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794965348185
+ },
+ {
+  "id": 79,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794965348206
+ },
+ {
+  "id": 80,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1794966550835
+ },
+ {
+  "id": 81,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1794966550912
+ },
+ {
+  "id": 82,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1794966550936
+ },
+ {
+  "id": 83,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1794966550965
+ },
+ {
+  "id": 84,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1794966550992
+ },
+ {
+  "id": 85,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1794966551017
+ },
+ {
+  "id": 86,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1794966551041
+ },
+ {
+  "id": 87,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795052942861
+ },
+ {
+  "id": 88,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795052942893
+ },
+ {
+  "id": 89,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795052942920
+ },
+ {
+  "id": 90,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795052942943
+ },
+ {
+  "id": 91,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795052942965
+ },
+ {
+  "id": 92,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795052942987
+ },
+ {
+  "id": 93,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795052943015
+ },
+ {
+  "id": 94,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-19）：懒猫 AI 全量表 清单 355 条（新上架 181 / 判重复 174）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 6 / 判重复 18）；白嫖计 limits.json 清单 131 条（新上架 70 / 判重复 61）；AIHot Token 羊毛 清单 62 条（新上架 0 / 判重复 62）；已登记跳过 0 条，本轮共新上架未核实存根 257 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795092052850
+ },
+ {
+  "id": 95,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795104660161
+ },
+ {
+  "id": 96,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795104660209
+ },
+ {
+  "id": 97,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795104660234
+ },
+ {
+  "id": 98,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795104660256
+ },
+ {
+  "id": 99,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795104660277
+ },
+ {
+  "id": 100,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795104660302
+ },
+ {
+  "id": 101,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795104660321
+ },
+ {
+  "id": 102,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795104660350
+ },
+ {
+  "id": 103,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-20）：懒猫 AI 全量表 清单 355 条（新上架 0 / 判重复 0）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 0）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 62 条（新上架 0 / 判重复 1）；已登记跳过 571 条，本轮共新上架未核实存根 0 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795137919930
+ },
+ {
+  "id": 104,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795139350007
+ },
+ {
+  "id": 105,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795139350043
+ },
+ {
+  "id": 106,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795139350072
+ },
+ {
+  "id": 107,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795139350095
+ },
+ {
+  "id": 108,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795139350121
+ },
+ {
+  "id": 109,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795139350146
+ },
+ {
+  "id": 110,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795139350172
+ },
+ {
+  "id": 111,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795139350195
+ },
+ {
+  "id": 112,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-21）：懒猫 AI 全量表 清单 360 条（新上架 2 / 判重复 3）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 1）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 64 条（新上架 0 / 判重复 3）；已登记跳过 570 条，本轮共新上架未核实存根 2 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795224320126
+ },
+ {
+  "id": 113,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795225745966
+ },
+ {
+  "id": 114,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795225745999
+ },
+ {
+  "id": 115,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795225746025
+ },
+ {
+  "id": 116,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795225746051
+ },
+ {
+  "id": 117,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795225746077
+ },
+ {
+  "id": 118,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795225746105
+ },
+ {
+  "id": 119,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795225746134
+ },
+ {
+  "id": 120,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795225746156
+ },
+ {
+  "id": 121,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-22）：懒猫 AI 全量表 清单 364 条（新上架 0 / 判重复 4）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 1 / 判重复 1）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 66 条（新上架 0 / 判重复 2）；已登记跳过 577 条，本轮共新上架未核实存根 1 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795310720252
+ },
+ {
+  "id": 122,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795312149602
+ },
+ {
+  "id": 123,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795312149628
+ },
+ {
+  "id": 124,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795312149648
+ },
+ {
+  "id": 125,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795312149672
+ },
+ {
+  "id": 126,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795312149693
+ },
+ {
+  "id": 127,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795312149714
+ },
+ {
+  "id": 128,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795312149734
+ },
+ {
+  "id": 129,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795312149756
+ },
+ {
+  "id": 130,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-23）：懒猫 AI 全量表 清单 369 条（新上架 2 / 判重复 3）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 0）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 65 条（新上架 0 / 判重复 7）；已登记跳过 577 条，本轮共新上架未核实存根 2 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795397120537
+ },
+ {
+  "id": 131,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795398545361
+ },
+ {
+  "id": 132,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795398545392
+ },
+ {
+  "id": 133,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795398545415
+ },
+ {
+  "id": 134,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795398545436
+ },
+ {
+  "id": 135,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795398545457
+ },
+ {
+  "id": 136,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795398545478
+ },
+ {
+  "id": 137,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795398545498
+ },
+ {
+  "id": 138,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795398545519
+ },
+ {
+  "id": 139,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795415503159
+ },
+ {
+  "id": 140,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795415503220
+ },
+ {
+  "id": 141,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795415503245
+ },
+ {
+  "id": 142,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795415503265
+ },
+ {
+  "id": 143,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795415503287
+ },
+ {
+  "id": 144,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795415503308
+ },
+ {
+  "id": 145,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795415503328
+ },
+ {
+  "id": 146,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795415503350
+ },
+ {
+  "id": 147,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795444939479
+ },
+ {
+  "id": 148,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795444939529
+ },
+ {
+  "id": 149,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795444939551
+ },
+ {
+  "id": 150,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795444939576
+ },
+ {
+  "id": 151,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795444939602
+ },
+ {
+  "id": 152,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795444939624
+ },
+ {
+  "id": 153,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795444939649
+ },
+ {
+  "id": 154,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795444939674
+ },
+ {
+  "id": 155,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795445004230
+ },
+ {
+  "id": 156,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795445004258
+ },
+ {
+  "id": 157,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795445004278
+ },
+ {
+  "id": 158,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795445004303
+ },
+ {
+  "id": 159,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795445004324
+ },
+ {
+  "id": 160,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795445004344
+ },
+ {
+  "id": 161,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795445004362
+ },
+ {
+  "id": 162,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795445004381
+ },
+ {
+  "id": 163,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-24）：懒猫 AI 全量表 清单 373 条（新上架 4 / 判重复 0）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 0）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 64 条（新上架 0 / 判重复 2）；已登记跳过 586 条，本轮共新上架未核实存根 4 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795483520389
+ },
+ {
+  "id": 164,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795484946183
+ },
+ {
+  "id": 165,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795484946212
+ },
+ {
+  "id": 166,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795484946240
+ },
+ {
+  "id": 167,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795484946267
+ },
+ {
+  "id": 168,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795484946304
+ },
+ {
+  "id": 169,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795484946329
+ },
+ {
+  "id": 170,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795484946355
+ },
+ {
+  "id": 171,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795484946377
+ },
+ {
+  "id": 172,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-25）：懒猫 AI 全量表 清单 377 条（新上架 4 / 判重复 0）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 1 / 判重复 2）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 67 条（新上架 0 / 判重复 6）；已登记跳过 586 条，本轮共新上架未核实存根 5 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795569920519
+ },
+ {
+  "id": 173,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795571349709
+ },
+ {
+  "id": 174,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795571349738
+ },
+ {
+  "id": 175,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795571349763
+ },
+ {
+  "id": 176,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795571349792
+ },
+ {
+  "id": 177,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795571349821
+ },
+ {
+  "id": 178,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795571349852
+ },
+ {
+  "id": 179,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795571349874
+ },
+ {
+  "id": 180,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795571349902
+ },
+ {
+  "id": 181,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795587627278
+ },
+ {
+  "id": 182,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795587627328
+ },
+ {
+  "id": 183,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795587627348
+ },
+ {
+  "id": 184,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795587627369
+ },
+ {
+  "id": 185,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795587627389
+ },
+ {
+  "id": 186,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795587627409
+ },
+ {
+  "id": 187,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795587627430
+ },
+ {
+  "id": 188,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795587627450
+ },
+ {
+  "id": 189,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-25）：懒猫 AI 全量表 清单 379 条（新上架 1 / 判重复 1）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 0）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 67 条（新上架 0 / 判重复 0）；已登记跳过 599 条，本轮共新上架未核实存根 1 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795587646360
+ },
+ {
+  "id": 190,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795587649837
+ },
+ {
+  "id": 191,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795587649859
+ },
+ {
+  "id": 192,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795587649884
+ },
+ {
+  "id": 193,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795587649904
+ },
+ {
+  "id": 194,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795587649925
+ },
+ {
+  "id": 195,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795587649988
+ },
+ {
+  "id": 196,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795587650013
+ },
+ {
+  "id": 197,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795587650038
+ },
+ {
+  "id": 198,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795590402792
+ },
+ {
+  "id": 199,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795590402850
+ },
+ {
+  "id": 200,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795590402873
+ },
+ {
+  "id": 201,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795590402892
+ },
+ {
+  "id": 202,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795590402915
+ },
+ {
+  "id": 203,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795590402936
+ },
+ {
+  "id": 204,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795590402955
+ },
+ {
+  "id": 205,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795590402974
+ },
+ {
+  "id": 206,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-25）：懒猫 AI 全量表 清单 379 条（新上架 0 / 判重复 0）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 0）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 66 条（新上架 0 / 判重复 0）；已登记跳过 600 条，本轮共新上架未核实存根 0 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795590409934
+ },
+ {
+  "id": 207,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-26）：懒猫 AI 全量表 清单 379 条（新上架 0 / 判重复 0）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 2）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 63 条（新上架 0 / 判重复 1）；已登记跳过 594 条，本轮共新上架未核实存根 0 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795656320500
+ },
+ {
+  "id": 208,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795657750558
+ },
+ {
+  "id": 209,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795657750604
+ },
+ {
+  "id": 210,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795657750625
+ },
+ {
+  "id": 211,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795657750646
+ },
+ {
+  "id": 212,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795657750666
+ },
+ {
+  "id": 213,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795657750687
+ },
+ {
+  "id": 214,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795657750708
+ },
+ {
+  "id": 215,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795657750733
+ },
+ {
+  "id": 216,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795738440344
+ },
+ {
+  "id": 217,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795738440374
+ },
+ {
+  "id": 218,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795738440396
+ },
+ {
+  "id": 219,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795738440417
+ },
+ {
+  "id": 220,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795738440438
+ },
+ {
+  "id": 221,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795738440460
+ },
+ {
+  "id": 222,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795738440482
+ },
+ {
+  "id": 223,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795738440508
+ },
+ {
+  "id": 224,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-27）：懒猫 AI 全量表 清单 382 条（新上架 0 / 判重复 3）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 2 / 判重复 3）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 68 条（新上架 0 / 判重复 5）；已登记跳过 592 条，本轮共新上架未核实存根 2 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795742720461
+ },
+ {
+  "id": 225,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795744150394
+ },
+ {
+  "id": 226,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795744150436
+ },
+ {
+  "id": 227,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795744150458
+ },
+ {
+  "id": 228,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795744150479
+ },
+ {
+  "id": 229,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795744150501
+ },
+ {
+  "id": 230,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795744150527
+ },
+ {
+  "id": 231,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795744150551
+ },
+ {
+  "id": 232,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795744150577
+ },
+ {
+  "id": 233,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-28）：懒猫 AI 全量表 清单 386 条（新上架 0 / 判重复 4）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 2）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 70 条（新上架 0 / 判重复 3）；已登记跳过 602 条，本轮共新上架未核实存根 0 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795829120815
+ },
+ {
+  "id": 234,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795830548073
+ },
+ {
+  "id": 235,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795830548106
+ },
+ {
+  "id": 236,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795830548133
+ },
+ {
+  "id": 237,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795830548184
+ },
+ {
+  "id": 238,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795830548207
+ },
+ {
+  "id": 239,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795830548233
+ },
+ {
+  "id": 240,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795830548259
+ },
+ {
+  "id": 241,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795830548322
+ },
+ {
+  "id": 242,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-29）：懒猫 AI 全量表 清单 390 条（新上架 0 / 判重复 4）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 0）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 73 条（新上架 0 / 判重复 7）；已登记跳过 607 条，本轮共新上架未核实存根 0 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1795915520843
+ },
+ {
+  "id": 243,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1795916948174
+ },
+ {
+  "id": 244,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1795916948199
+ },
+ {
+  "id": 245,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1795916948223
+ },
+ {
+  "id": 246,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1795916948259
+ },
+ {
+  "id": 247,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1795916948290
+ },
+ {
+  "id": 248,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1795916948315
+ },
+ {
+  "id": 249,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1795916948357
+ },
+ {
+  "id": 250,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1795916948380
+ },
+ {
+  "id": 251,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-11-30）：懒猫 AI 全量表 清单 391 条（新上架 0 / 判重复 1）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 1 / 判重复 2）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 71 条（新上架 0 / 判重复 1）；已登记跳过 612 条，本轮共新上架未核实存根 1 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796001909590
+ },
+ {
+  "id": 252,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796003349280
+ },
+ {
+  "id": 253,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796003349326
+ },
+ {
+  "id": 254,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796003349360
+ },
+ {
+  "id": 255,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796003349404
+ },
+ {
+  "id": 256,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796003349457
+ },
+ {
+  "id": 257,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796003349505
+ },
+ {
+  "id": 258,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796003349533
+ },
+ {
+  "id": 259,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796003349573
+ },
+ {
+  "id": 260,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-01）：懒猫 AI 全量表 清单 395 条（新上架 2 / 判重复 2）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 6）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 66 条（新上架 0 / 判重复 0）；已登记跳过 606 条，本轮共新上架未核实存根 2 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796088322146
+ },
+ {
+  "id": 261,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796089755668
+ },
+ {
+  "id": 262,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796089755695
+ },
+ {
+  "id": 263,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796089755716
+ },
+ {
+  "id": 264,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796089755736
+ },
+ {
+  "id": 265,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796089755757
+ },
+ {
+  "id": 266,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796089755778
+ },
+ {
+  "id": 267,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796089755797
+ },
+ {
+  "id": 268,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796089755821
+ },
+ {
+  "id": 269,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796170323010
+ },
+ {
+  "id": 270,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796170323036
+ },
+ {
+  "id": 271,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796170323057
+ },
+ {
+  "id": 272,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796170323081
+ },
+ {
+  "id": 273,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796170323105
+ },
+ {
+  "id": 274,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796170323130
+ },
+ {
+  "id": 275,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796170323154
+ },
+ {
+  "id": 276,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796170323177
+ },
+ {
+  "id": 277,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796170337007
+ },
+ {
+  "id": 278,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796170337033
+ },
+ {
+  "id": 279,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796170337061
+ },
+ {
+  "id": 280,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796170337124
+ },
+ {
+  "id": 281,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796170337181
+ },
+ {
+  "id": 282,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796170337205
+ },
+ {
+  "id": 283,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796170337233
+ },
+ {
+  "id": 284,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796170337257
+ },
+ {
+  "id": 285,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-02）：懒猫 AI 全量表 清单 399 条（新上架 4 / 判重复 0）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 1 / 判重复 3）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 66 条（新上架 0 / 判重复 2）；已登记跳过 610 条，本轮共新上架未核实存根 5 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796174720548
+ },
+ {
+  "id": 286,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796176143173
+ },
+ {
+  "id": 287,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796176143212
+ },
+ {
+  "id": 288,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796176143234
+ },
+ {
+  "id": 289,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796176143259
+ },
+ {
+  "id": 290,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796176143284
+ },
+ {
+  "id": 291,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796176143305
+ },
+ {
+  "id": 292,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796176143328
+ },
+ {
+  "id": 293,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796176143353
+ },
+ {
+  "id": 294,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-03）：懒猫 AI 全量表 清单 403 条（新上架 2 / 判重复 2）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 0）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 68 条（新上架 0 / 判重复 3）；已登记跳过 619 条，本轮共新上架未核实存根 2 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796261120366
+ },
+ {
+  "id": 295,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796262544029
+ },
+ {
+  "id": 296,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796262544067
+ },
+ {
+  "id": 297,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796262544098
+ },
+ {
+  "id": 298,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796262544122
+ },
+ {
+  "id": 299,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796262544146
+ },
+ {
+  "id": 300,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796262544170
+ },
+ {
+  "id": 301,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796262544191
+ },
+ {
+  "id": 302,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796262544212
+ },
+ {
+  "id": 303,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-04）：懒猫 AI 全量表 清单 408 条（新上架 0 / 判重复 5）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 2）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 69 条（新上架 0 / 判重复 5）；已登记跳过 620 条，本轮共新上架未核实存根 0 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796314846404
+ },
+ {
+  "id": 304,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796314851208
+ },
+ {
+  "id": 305,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796314851247
+ },
+ {
+  "id": 306,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796314851283
+ },
+ {
+  "id": 307,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796314851319
+ },
+ {
+  "id": 308,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796314851355
+ },
+ {
+  "id": 309,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796314851383
+ },
+ {
+  "id": 310,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796314851407
+ },
+ {
+  "id": 311,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796314851444
+ },
+ {
+  "id": 312,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-04）：懒猫 AI 全量表 清单 408 条（新上架 0 / 判重复 0）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 0）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 70 条（新上架 0 / 判重复 1）；已登记跳过 632 条，本轮共新上架未核实存根 0 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796347520338
+ },
+ {
+  "id": 313,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796348950099
+ },
+ {
+  "id": 314,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796348950130
+ },
+ {
+  "id": 315,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796348950164
+ },
+ {
+  "id": 316,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796348950189
+ },
+ {
+  "id": 317,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796348950211
+ },
+ {
+  "id": 318,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796348950241
+ },
+ {
+  "id": 319,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796348950267
+ },
+ {
+  "id": 320,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796348950296
+ },
+ {
+  "id": 321,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-05）：懒猫 AI 全量表 清单 413 条（新上架 2 / 判重复 3）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 1）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 70 条（新上架 0 / 判重复 2）；已登记跳过 630 条，本轮共新上架未核实存根 2 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796433920104
+ },
+ {
+  "id": 322,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796435358599
+ },
+ {
+  "id": 323,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796435358634
+ },
+ {
+  "id": 324,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796435358665
+ },
+ {
+  "id": 325,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796435358696
+ },
+ {
+  "id": 326,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796435358734
+ },
+ {
+  "id": 327,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796435358763
+ },
+ {
+  "id": 328,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796435358797
+ },
+ {
+  "id": 329,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796435358829
+ },
+ {
+  "id": 330,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-06）：懒猫 AI 全量表 清单 418 条（新上架 0 / 判重复 5）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 1 / 判重复 1）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 71 条（新上架 0 / 判重复 3）；已登记跳过 634 条，本轮共新上架未核实存根 1 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796520309722
+ },
+ {
+  "id": 331,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796521751658
+ },
+ {
+  "id": 332,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796521751716
+ },
+ {
+  "id": 333,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796521751762
+ },
+ {
+  "id": 334,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796521751801
+ },
+ {
+  "id": 335,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796521751847
+ },
+ {
+  "id": 336,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796521751917
+ },
+ {
+  "id": 337,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796521752045
+ },
+ {
+  "id": 338,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796521752098
+ },
+ {
+  "id": 339,
+  "deal_slug": null,
+  "source_name": "全量官方复核 · 2026-12-06",
+  "source_url": "",
+  "status": "可达",
+  "note": "2026-12-06 逐一打开厂商官方页复核 42 张已核实/部分核实卡，本次按官方原文更新 15 条：七牛云 Conatus 延期至 2026-12-31 23:59；华为果办免费版更正为每日 50 积分；ACE Music 免费档更正为每天 4 首歌；MiniMax Code 改为新用户每天自动获 400 积分（仍部分核实）；Qoder 加注 2026-11-19 起仅 Pro 试用/付费个人版可领；华为码道、AutoClaw、Hy4、StepAudio 3（到期更正为 2026-11-23）、蚂蚁百灵 Ling-3.2-flash（现价 ¥2.00/¥6.00 每 1M）归档为已结束；OpenCode 重写为 DeepSeek V4.1 Flash Free 等限时免费（MiniMax 收费、LongCat-2.0 已下线）；小米 MiMo TTS 官方入口换为官方静态定价文档；Drex 注册金 3 个月、百灵 20 元券 60 天、百炼额度 90 天有效期已补记。其余已核实/部分核实卡与官方页一致，未改动。",
+  "checked_at": 1796570220458
+ },
+ {
+  "id": 340,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-07）：懒猫 AI 全量表 清单 422 条（新上架 2 / 判重复 2）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 3 / 判重复 2）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 71 条（新上架 0 / 判重复 3）；已登记跳过 636 条，本轮共新上架未核实存根 5 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796606720121
+ },
+ {
+  "id": 341,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796608153280
+ },
+ {
+  "id": 342,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796608153321
+ },
+ {
+  "id": 343,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796608153366
+ },
+ {
+  "id": 344,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796608153389
+ },
+ {
+  "id": 345,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796608153413
+ },
+ {
+  "id": 346,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796608153440
+ },
+ {
+  "id": 347,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796608153485
+ },
+ {
+  "id": 348,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796608153519
+ },
+ {
+  "id": 349,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-08）：懒猫 AI 全量表 清单 425 条（新上架 1 / 判重复 2）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 1）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 78 条（新上架 0 / 判重复 8）；已登记跳过 646 条，本轮共新上架未核实存根 1 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796693121713
+ },
+ {
+  "id": 350,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796694549359
+ },
+ {
+  "id": 351,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796694549413
+ },
+ {
+  "id": 352,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796694549451
+ },
+ {
+  "id": 353,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796694549498
+ },
+ {
+  "id": 354,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796694549561
+ },
+ {
+  "id": 355,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796694549588
+ },
+ {
+  "id": 356,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796694549616
+ },
+ {
+  "id": 357,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796694549653
+ },
+ {
+  "id": 358,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-09）：懒猫 AI 全量表 清单 428 条（新上架 1 / 判重复 2）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 1 / 判重复 2）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 77 条（新上架 0 / 判重复 2）；已登记跳过 652 条，本轮共新上架未核实存根 2 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796779521811
+ },
+ {
+  "id": 359,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796780949546
+ },
+ {
+  "id": 360,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796780949601
+ },
+ {
+  "id": 361,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796780949631
+ },
+ {
+  "id": 362,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796780949669
+ },
+ {
+  "id": 363,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796780949703
+ },
+ {
+  "id": 364,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796780949739
+ },
+ {
+  "id": 365,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796780949775
+ },
+ {
+  "id": 366,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796780949821
+ },
+ {
+  "id": 367,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796828202504
+ },
+ {
+  "id": 368,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796828202546
+ },
+ {
+  "id": 369,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796828202575
+ },
+ {
+  "id": 370,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796828202606
+ },
+ {
+  "id": 371,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796828202642
+ },
+ {
+  "id": 372,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796828202672
+ },
+ {
+  "id": 373,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796828202702
+ },
+ {
+  "id": 374,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796828202735
+ },
+ {
+  "id": 375,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796828363946
+ },
+ {
+  "id": 376,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796828364059
+ },
+ {
+  "id": 377,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796828364114
+ },
+ {
+  "id": 378,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796828364162
+ },
+ {
+  "id": 379,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "抓取失败（HTTP 网络错误）",
+  "note": "本次未能抓取，未更新核实日期",
+  "checked_at": 1796828364212
+ },
+ {
+  "id": 380,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796828364274
+ },
+ {
+  "id": 381,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "抓取失败（HTTP 网络错误）",
+  "note": "本次未能抓取，未更新核实日期",
+  "checked_at": 1796828364324
+ },
+ {
+  "id": 382,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796828364360
+ },
+ {
+  "id": 383,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-10）：懒猫 AI 全量表 清单 431 条（新上架 1 / 判重复 2）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 2 / 判重复 3）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 63 条（新上架 0 / 判重复 6）；已登记跳过 635 条，本轮共新上架未核实存根 3 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796865921560
+ },
+ {
+  "id": 384,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796867350262
+ },
+ {
+  "id": 385,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796867350298
+ },
+ {
+  "id": 386,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796867350322
+ },
+ {
+  "id": 387,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796867350347
+ },
+ {
+  "id": 388,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796867350376
+ },
+ {
+  "id": 389,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796867350400
+ },
+ {
+  "id": 390,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796867350427
+ },
+ {
+  "id": 391,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796867350450
+ },
+ {
+  "id": 392,
+  "deal_slug": null,
+  "source_name": "豆包两卡改判部分核实 · 2026-12-10",
+  "source_url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/incentive-campaign-rules/f7f2c423-c770-44e7-9be4-bd67a28f074e.html",
+  "status": "可达",
+  "note": "2026-12-10 打开豆包官方活动规则文档核对，本次将 2 张豆包卡由「未核实」改判「部分核实」（核实日期 2026-12-10，官方入口换为该规则文档）：每日签到卡——规则文档原文确认活动在豆包电脑版与豆包工作电脑版（PC 双端）开展、双端签到与任务进度打通、奖励不重复发放、每日签到每天可领 1 次次日刷新、赠送额度自发放起 30 天有效且优先消耗；但 200 额度/天、周一翻倍、累计 500/2000/5000 另送 200/500/1300、30 天合计 8800 等数字规则文档未印，系 IT之家 2026-10-30 官方活动报道与 GitHub awesome-free-token 清单多方一致口径，未获官方文档确认，故只标部分核实，到期仍未公布（开始与结束时间以活动页面展示为准）。新用户 30 天体验卡——依据同为 IT之家报道与 GitHub 清单（首次登录双端任一的新用户可领 30 天免费体验，覆盖除生视频、Pro 模型以外的能力，领取后 30 天有效），规则文档本身未提及该体验，同样只标部分核实，到期未公布。两卡风险提示均保留 2026-11-12 查 doubao.com 无公开页面的旧注作为历史；额度、条件、分类、地区未改动。",
+  "checked_at": 1796894101950
+ },
+ {
+  "id": 393,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-11）：懒猫 AI 全量表 清单 434 条（新上架 0 / 判重复 3）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 4）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 4 条（新上架 0 / 判重复 0）；已登记跳过 586 条，本轮共新上架未核实存根 0 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1796952309132
+ },
+ {
+  "id": 394,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1796953745221
+ },
+ {
+  "id": 395,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1796953745274
+ },
+ {
+  "id": 396,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1796953745307
+ },
+ {
+  "id": 397,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1796953745349
+ },
+ {
+  "id": 398,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1796953745396
+ },
+ {
+  "id": 399,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1796953745430
+ },
+ {
+  "id": 400,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1796953745461
+ },
+ {
+  "id": 401,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1796953745512
+ },
+ {
+  "id": 402,
+  "deal_slug": "sweep-lanmao-baidu-aistudio-daily-gpu",
+  "source_name": "单卡复查 · 百度飞桨 AI Studio 每日免费 GPU 算力（8 点 / 天，V100）",
+  "source_url": "https://lanmao.ai/zh/o/baidu-aistudio-daily-gpu/",
+  "status": "可达",
+  "note": "复查完成：来源「懒猫 AI」与官方页内容仍对得上（额度、条件、状态无变化），最后核实时间更新为 2026-12-11。",
+  "checked_at": 1796958557467
+ },
+ {
+  "id": 403,
+  "deal_slug": "sweep-lanmao-kaggle-notebooks-free-gpu",
+  "source_name": "单卡复查 · Kaggle Notebooks（免费 GPU/TPU 时长）",
+  "source_url": "https://lanmao.ai/zh/o/kaggle-notebooks-free-gpu/",
+  "status": "可达",
+  "note": "复查完成：来源「懒猫 AI」与官方页内容仍对得上（额度、条件、状态无变化），最后核实时间更新为 2026-12-11。",
+  "checked_at": 1796958557529
+ },
+ {
+  "id": 404,
+  "deal_slug": null,
+  "source_name": "飞桨 AI Studio 与 Kaggle 两卡标已核实 · 2026-12-11",
+  "source_url": "https://lanmao.ai/zh/o/baidu-aistudio-daily-gpu/",
+  "status": "可达",
+  "note": "2026-12-11 将 2 张免费算力卡由「未核实」存根改判「已核实」（核实日期 2026-12-11），并补全额度、条件、地区与官方入口：①百度飞桨 AI Studio 每日免费 GPU 算力——每天运行项目送 8 算力点，1 点 = 2 小时 V100 16GB（或 1 小时 V100 32GB），约合每天 16 小时 V100 16GB，新手任务另送 100 点（90 天有效），需大陆手机号与实名认证；依据懒猫 AI 2026-12-03 对照飞桨官方帮助文档「算力卡」原文的核对，今日复查来源页（https://lanmao.ai/zh/o/baidu-aistudio-daily-gpu/ ）与官方文档仍对得上，官方入口 https://aistudio.baidu.com/ 。②Kaggle Notebooks——每周约 30 小时免费 GPU（T4 x2，各 16GB）、约 20 小时 TPU，单次最长 12 小时（TPU 9 小时），手机验证即可、无需信用卡、忙时可能排队；依据 Kaggle 官方文档 https://www.kaggle.com/docs/notebooks 与 https://www.kaggle.com/docs/efficient-gpu-usage ，今日复查仍对得上。两卡到期均为未公布（官方未公布结束日期），其余卡片未改动。",
+  "checked_at": 1796958744119
+ },
+ {
+  "id": 405,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-12）：懒猫 AI 全量表 清单 437 条（新上架 0 / 判重复 3）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 4）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 4 条（新上架 0 / 判重复 0）；已登记跳过 589 条，本轮共新上架未核实存根 0 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1797038714739
+ },
+ {
+  "id": 406,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1797040148680
+ },
+ {
+  "id": 407,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1797040148730
+ },
+ {
+  "id": 408,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1797040148769
+ },
+ {
+  "id": 409,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1797040148794
+ },
+ {
+  "id": 410,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1797040148817
+ },
+ {
+  "id": 411,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1797040148848
+ },
+ {
+  "id": 412,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1797040148870
+ },
+ {
+  "id": 413,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1797040148896
+ },
+ {
+  "id": 414,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-13）：懒猫 AI 全量表 清单 440 条（新上架 1 / 判重复 2）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 0 / 判重复 1）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 4 条（新上架 0 / 判重复 0）；已登记跳过 595 条，本轮共新上架未核实存根 1 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1797125108538
+ },
+ {
+  "id": 415,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1797126549635
+ },
+ {
+  "id": 416,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1797126549700
+ },
+ {
+  "id": 417,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1797126549726
+ },
+ {
+  "id": 418,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1797126549748
+ },
+ {
+  "id": 419,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1797126549771
+ },
+ {
+  "id": 420,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1797126549798
+ },
+ {
+  "id": 421,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "抓取失败（HTTP 404）",
+  "note": "本次未能抓取，未更新核实日期",
+  "checked_at": 1797126549825
+ },
+ {
+  "id": 422,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1797126549848
+ },
+ {
+  "id": 423,
+  "deal_slug": null,
+  "source_name": "每日扫新 · 四源全量比对",
+  "source_url": "",
+  "status": "可达",
+  "note": "扫新完成（2026-12-14）：懒猫 AI 全量表 清单 444 条（新上架 0 / 判重复 4）；赛博鸡蛋 · 免费额度分类 清单 24 条（新上架 2 / 判重复 0）；白嫖计 limits.json 清单 131 条（新上架 0 / 判重复 0）；AIHot Token 羊毛 清单 4 条（新上架 0 / 判重复 0）；已登记跳过 597 条，本轮共新上架未核实存根 2 条。存根只写标题、来源链接与首次发现日期，不预填额度/到期/评分、不挂领取按钮，待逐条核实后转正。如实说明：短命活动可能在两次每日扫描之间开始并结束，四站都没有收录的优惠仍抓不到，扫新不承诺零漏网。",
+  "checked_at": 1797211507652
+ },
+ {
+  "id": 424,
+  "deal_slug": null,
+  "source_name": "懒猫 AI",
+  "source_url": "",
+  "status": "可达",
+  "note": "全量表仍含七牛云 Conatus 条目",
+  "checked_at": 1797212947399
+ },
+ {
+  "id": 425,
+  "deal_slug": null,
+  "source_name": "赛博鸡蛋 · ZCode 条目",
+  "source_url": "",
+  "status": "可达",
+  "note": "ZCode 每天 800 万 Token 体验条目仍在",
+  "checked_at": 1797212947424
+ },
+ {
+  "id": 426,
+  "deal_slug": null,
+  "source_name": "七牛云官方活动页",
+  "source_url": "",
+  "status": "可达",
+  "note": "Conatus 活动页仍可打开",
+  "checked_at": 1797212947448
+ },
+ {
+  "id": 427,
+  "deal_slug": null,
+  "source_name": "ZCode 官方文档",
+  "source_url": "",
+  "status": "可达",
+  "note": "连接模型文档仍可打开",
+  "checked_at": 1797212947470
+ },
+ {
+  "id": 428,
+  "deal_slug": null,
+  "source_name": "OpenRouter 官方隐身页 · Crouton",
+  "source_url": "",
+  "status": "可达",
+  "note": "官方页仍写明已揭晓为 Muse Ember 早期版且隐身期已结束，Crouton 保持「已核实 · 已结束」",
+  "checked_at": 1797212947497
+ },
+ {
+  "id": 429,
+  "deal_slug": null,
+  "source_name": "AIHot Token 羊毛",
+  "source_url": "",
+  "status": "可达",
+  "note": "页面可达，未检出 Crouton 条目",
+  "checked_at": 1797212947521
+ },
+ {
+  "id": 430,
+  "deal_slug": null,
+  "source_name": "小米 MiMo 官方定价页",
+  "source_url": "",
+  "status": "可达",
+  "note": "定价页仍标注 TTS 三款模型（mimo-v2.5-tts / voiceclone / voicedesign）限时免费",
+  "checked_at": 1797212947555
+ },
+ {
+  "id": 431,
+  "deal_slug": null,
+  "source_name": "白嫖计 limits.json",
+  "source_url": "",
+  "status": "可达",
+  "note": "已核实额度库共 131 条，OpenRouter 通用免费层条目仍在",
+  "checked_at": 1797212947580
+ }
+]

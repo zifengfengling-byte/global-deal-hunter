@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794463017701,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1794463017701,
+      "tag": "0002_deals_and_checks_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794464400213,
+      "tag": "0003_add_lifecycle_and_quota_headline",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1794469277914,
+      "tag": "0004_add_partial_verification_status",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1795091857236,
+      "tag": "0005_add_sweep_seen_registry",
+      "breakpoints": true
+    }
+  ]
+}
